@@ -9,7 +9,7 @@ class DriverNode(Node):
         super().__init__('driver')
         self.motor_publisher = self.create_publisher(XycarMotor, 'xycar_motor', 1)
         self.motor_msg = XycarMotor()
-
+        #test
         # 파라미터 초기화
         self.speed = self.declare_parameter("speed", 50).value
         self.angle = 0
